@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Fixture Tech Desk</title><id>urn:fixture:tech</id><updated>FIXTURE_DATE_ISO</updated>
+<entry><title>Open-weight language model matches larger rivals on reasoning tests</title><link href="https://example.test/tech/open-model"/><id>tech-1</id><updated>FIXTURE_DATE_ISO</updated><summary>Researchers released an open-weight language model that scores close to much larger AI systems on maths and coding benchmarks while running on a single GPU.</summary></entry>
+<entry><title>Indian startup raises funding for battery recycling</title><link href="https://example.test/tech/battery"/><id>tech-2</id><updated>FIXTURE_DATE_ISO</updated><summary>A Bengaluru startup that recovers lithium and cobalt from used phone batteries raised a Series A round to build a second plant.</summary></entry>
+<entry><title>Open weight language model matches larger rivals on reasoning tests</title><link href="https://example.test/tech/open-model-dup"/><id>tech-3</id><updated>FIXTURE_DATE_ISO</updated><summary>A newly released open-weight AI model performs close to larger systems on maths and coding benchmarks, its developers said.</summary></entry>
+</feed>

@@ -1,0 +1,29 @@
+# Aviato Reader on your always-on computer (Linux; see README for macOS).
+# Host networking lets the container reach Ollama (127.0.0.1:11434) and
+# LiteLLM (127.0.0.1:4000) on the host without exposing them to the LAN.
+services:
+  aviato-reader:
+    build:
+      context: .
+      args:
+        INSTALL_CALIBRE: "false"   # set "true" for AZW3 export (adds ~600 MB)
+    image: aviato-reader:latest
+    container_name: aviato-reader
+    network_mode: host
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      LIBRARY_DIR: /library
+      # For networks without an IPv6 route. Node's happy-eyeballs gives each address only
+      # 250 ms, so a slow IPv4 connect to a feed (NDTV, TechCrunch) failed with
+      # ETIMEDOUT. Prefer IPv4 and give each attempt a full second.
+      NODE_OPTIONS: "--dns-result-order=ipv4first --network-family-autoselection-attempt-timeout=1000"
+    volumes:
+      - ./data:/app/data
+      # Books served by the dashboard catalog, read-only
+      - ${HOME}/kindle-library:/library:ro
+    restart: unless-stopped
+    mem_limit: 1g
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }

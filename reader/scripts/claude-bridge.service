@@ -1,0 +1,20 @@
+# systemd user unit for the Claude bridge. Assumes the repo is at ~/kindle-companion.
+# Install:
+#   mkdir -p ~/.config/systemd/user && cp reader/scripts/claude-bridge.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now claude-bridge
+# The token lives in ~/.config/claude-bridge.env (mode 600):  CLAUDE_BRIDGE_TOKEN=...
+[Unit]
+Description=Claude CLI bridge for Aviato Reader (127.0.0.1:8091)
+After=network-online.target
+
+[Service]
+EnvironmentFile=%h/.config/claude-bridge.env
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 %h/kindle-companion/reader/scripts/claude-bridge.py
+Restart=on-failure
+RestartSec=5
+# Cap the bridge plus its CLI children so a runaway call cannot starve Ollama or the dashboard
+MemoryMax=1200M
+
+[Install]
+WantedBy=default.target

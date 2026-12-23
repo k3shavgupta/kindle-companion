@@ -1,0 +1,87 @@
+/* Aviato Reader — Kindle stylesheet.
+   Written for the old WebKit in the Kindle browser: no flexbox, no grid,
+   no transitions, no shadows, no colour. Tables are used for side-by-side
+   buttons because they are the most reliable layout on that engine. */
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: Georgia, "Bookerly", "Times New Roman", serif; font-size: 20px; line-height: 1.45; -webkit-text-size-adjust: 100%; }
+.wrap { padding: 8px 18px 16px; }
+a { color: #000; }
+h1, h2, h3 { font-weight: normal; margin: 0; }
+p { margin: 0 0 0.7em; }
+hr { border: 0; border-top: 1px solid #000; margin: 12px 0; }
+small, .small { font-size: 16px; }
+.sans { font-family: Helvetica, Arial, sans-serif; }
+.label { font-family: Helvetica, Arial, sans-serif; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; }
+.muted { font-size: 16px; }
+.center { text-align: center; }
+
+/* Masthead and greeting */
+.masthead { font-size: 30px; letter-spacing: 8px; text-align: center; padding: 12px 0 8px; border-bottom: 3px double #000; }
+.greet { font-size: 22px; text-align: center; padding: 14px 0 10px; font-style: italic; }
+.dateline { text-align: center; font-size: 15px; font-family: Helvetica, Arial, sans-serif; letter-spacing: 1px; padding-bottom: 6px; }
+
+/* Large tappable rows separated by thin rules */
+.row { display: block; text-decoration: none; color: #000; border-top: 1px solid #000; padding: 13px 2px 12px; min-height: 40px; }
+.row:last-child { border-bottom: 1px solid #000; }
+.row .title { font-size: 23px; display: block; }
+.row .meta { font-size: 17px; display: block; margin-top: 2px; }
+.rows { margin: 8px 0; }
+.links .row { padding: 15px 2px; font-family: Helvetica, Arial, sans-serif; font-size: 18px; letter-spacing: 2px; text-transform: uppercase; }
+
+/* Buttons */
+.btn { display: block; text-align: center; border: 2px solid #000; padding: 12px 6px; margin: 8px 0; font-size: 19px; line-height: 1.25; text-decoration: none; background: #fff; color: #000; width: 100%; -webkit-box-sizing: border-box; box-sizing: border-box; -webkit-appearance: none; border-radius: 0; font-family: inherit; cursor: pointer; }
+.btn.primary { border-width: 3px; font-weight: bold; }
+.btn.small { padding: 8px 4px; font-size: 16px; }
+form { margin: 0; }
+table.bar { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.bar td { padding: 0 3px; vertical-align: middle; }
+table.bar td:first-child { padding-left: 0; }
+table.bar td:last-child { padding-right: 0; }
+
+/* Top bar */
+.top { border-bottom: 1px solid #000; padding: 6px 0 6px; font-family: Helvetica, Arial, sans-serif; font-size: 15px; }
+.top a { text-decoration: none; display: block; padding: 6px 0; }
+.top .c { text-align: center; }
+.top .r { text-align: right; }
+
+/* Forms */
+input[type=text], input[type=number], input[type=password], textarea, select { width: 100%; -webkit-box-sizing: border-box; box-sizing: border-box; font-size: 20px; padding: 10px; border: 2px solid #000; border-radius: 0; font-family: inherit; background: #fff; color: #000; -webkit-appearance: none; }
+textarea { height: 120px; }
+label { display: block; margin: 10px 0 4px; }
+.choice { display: block; border-top: 1px solid #000; padding: 12px 2px; }
+.choice input { width: 22px; height: 22px; vertical-align: middle; margin-right: 10px; }
+
+/* Reader */
+.reader { padding-top: 6px; }
+.reader .p, .reader .h, .reader .quote, .reader .li, .reader .pre { display: block; color: #000; text-decoration: none; margin: 0 0 0.6em; }
+.reader .p { text-indent: 1.2em; }
+.reader .cont { text-indent: 0; margin-top: -0.6em; }
+.reader .h { font-size: 1.25em; font-weight: bold; text-align: center; margin: 0.4em 0 0.8em; text-indent: 0; }
+.reader .quote { margin-left: 1.2em; font-style: italic; }
+.reader .li { margin-left: 1em; }
+.reader .pre { font-family: Courier, monospace; font-size: 0.85em; white-space: pre-wrap; }
+.pageinfo { text-align: center; font-family: Helvetica, Arial, sans-serif; font-size: 14px; padding: 2px 0; }
+.fs-S { font-size: 17px; } .fs-M { font-size: 20px; } .fs-L { font-size: 23px; } .fs-XL { font-size: 27px; }
+.lh-tight { line-height: 1.3; } .lh-normal { line-height: 1.5; } .lh-loose { line-height: 1.75; }
+
+/* Selected passage and answers */
+.selected { border-left: 5px solid #000; padding: 4px 0 4px 12px; margin: 10px 0 12px; font-size: 18px; }
+.answer { font-size: 21px; line-height: 1.5; margin: 12px 0; }
+.answer p { margin-bottom: 0.6em; }
+.notice { border: 1px dashed #000; padding: 8px 10px; font-size: 15px; font-family: Helvetica, Arial, sans-serif; margin: 10px 0; }
+.refs { font-size: 16px; font-family: Helvetica, Arial, sans-serif; }
+.q { font-style: italic; margin: 8px 0 4px; }
+
+/* Newspaper */
+.story h2 { font-size: 24px; line-height: 1.2; margin: 8px 0 6px; font-weight: bold; }
+.story .src { font-size: 15px; font-family: Helvetica, Arial, sans-serif; margin-top: 6px; }
+.byline { font-family: Helvetica, Arial, sans-serif; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; margin-top: 8px; }
+
+/* Flashcards */
+.card-q { font-size: 24px; line-height: 1.4; margin: 18px 0; }
+.card-a { font-size: 22px; line-height: 1.4; margin: 12px 0 18px; border-top: 1px solid #000; padding-top: 12px; }
+.rate td { text-align: center; }
+.rate .btn { padding: 14px 2px; margin: 4px 0 2px; }
+.interval { font-size: 14px; font-family: Helvetica, Arial, sans-serif; display: block; }
+img.hindi { max-width: 100%; display: block; margin: 8px 0; }
+img.cover { max-width: 140px; border: 1px solid #000; }

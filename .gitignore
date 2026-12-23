@@ -1,0 +1,33 @@
+# Keys, personal data and anything a server writes. Never commit these.
+.env
+.env.*
+!.env.example
+**/server/config.json*
+**/server/state.json*
+**/server/images/
+**/server/photos/
+**/server/*.log
+.reader-token
+library.txt
+server.txt
+*.key
+*.pem
+*.webloc
+data/
+tailscaled.state
+
+# Build output and caches
+node_modules/
+dist/
+test-results/
+playwright-report/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+sleep-screens/out/
+sleep-screens/custom/
+
+# Claude Code: share the setup skill, keep everything else private
+.claude/*
+!/.claude/skills/
