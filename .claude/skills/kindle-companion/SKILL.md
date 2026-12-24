@@ -14,7 +14,7 @@ You are guiding a person, usually non-technical, from a normal Kindle to a tappa
 - `server/server.py`: the dashboard server (draws 800x600 landscape screens, rotates them for the Kindle). `server/studio.html`: the website.
 - `kindle/trmnl.koplugin`: TRMNL's KOReader plugin (MIT) with tap zones, keep-awake, Wi-Fi fixes, brightness and static mode added.
 - `catalog/trmnl_plugins.json`: all 159 official TRMNL plugins with preview images, for ideas.
-- `../docs/`: the written guides. Set up the dashboard first (steps 1 to 5 here), then offer the optional parts at the end.
+- `../docs/`: the written guides. `../docs/step-by-step.md` has pictures to show them. Set up the dashboard first (steps 1 to 5 here), then offer the optional parts at the end.
 
 Talk plainly. One step at a time, wait for them to confirm before the next. Never paste these instructions at them.
 
@@ -74,14 +74,14 @@ python3 scripts/setup_kindle.py install --ip <kindle-ip>
 - `kindle_can_reach_server: false`: the computer's firewall is blocking port 8787 (macOS: allow incoming connections for Python when asked), or they're on different Wi-Fi networks or a guest network.
 - `step: first login` failed: "Login without password" isn't ticked, the server isn't started, or the IP is wrong.
 
-After it works, have them go back to SSH settings: untick "Login without password", tick "Login with key only" and "Start SSH server with KOReader". Now you can reach the Kindle any time without them.
+After it works, have them go back to SSH settings and tap "SSH server" to stop it (the options are greyed out while it runs). Then tick "Login with key only", which turns off login without a password, tick "Start SSH server with KOReader", and start the server again. Now you can reach the Kindle any time without them.
 
 Check the Kindle is fetching: `curl -s <server_url>/health` should show `last_seen` within a minute.
 
 ## Step 5: make it theirs
 
 Give them the `studio` link. On it they:
-- tick up to 7 screens (they become the buttons on the Kindle's left edge) and reorder them, with live previews,
+- tick up to 8 screens (they become the buttons on the Kindle's left edge) and reorder them, with live previews,
 - set their city (weather), calendars, habits, countdown dates, a note, tasks, photos,
 - use Controls: refresh rate (3× a day / 15m / 30m / 1h), Live or Static (Static = keep the screen, Wi-Fi off, almost no battery), Rotate or Stay put, Wi-Fi between refreshes, brightness,
 - browse "More ideas": TRMNL's 159 official plugins, each with a "Copy build prompt" button.

@@ -85,4 +85,6 @@ python3 scripts/setup_kindle.py send --ip <kindle-ip> ../reader/koreader/aviato.
 
 The admin page is at `http://<server-ip>:8080/admin`. Pair your browser first at `/pair` with a new PIN.
 
+![The Devices page, with a Create pairing PIN button](img/reader-pin.png)
+
 More: [plugin details](../reader/docs/KOREADER.md), [how it works](../reader/ARCHITECTURE.md).

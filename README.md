@@ -2,13 +2,17 @@
 
 Turn an old jailbroken Kindle into a tappable dashboard and an AI reading companion. It runs from your own computer. No subscription.
 
+![A Kindle on its side showing the habits screen, and a Kindle upright showing a sleep screen](docs/img/hero.png)
+
+**New here? Follow the [step-by-step guide with pictures](docs/step-by-step.md).**
+
 | Today | Habits | To-do |
 | --- | --- | --- |
 | ![Today](docs/img/today.png) | ![Habits](docs/img/habits.png) | ![To-do](docs/img/todo.png) |
 | **Weather** | **Books** | **AI Reader** |
 | ![Weather](docs/img/weather.png) | ![Books](docs/img/books.png) | ![AI Reader](docs/img/reader.png) |
 
-*Example data.*
+*Real screens with example data. The Kindles at the top are drawn.*
 
 ## What you get
 
@@ -37,7 +41,7 @@ git clone https://github.com/k3shavgupta/kindle-companion.git
 cd kindle-companion/dashboard && python3 scripts/start_server.py
 ```
 
-Then follow the guides in order:
+Then follow the [step-by-step guide](docs/step-by-step.md). For more detail on one part:
 
 1. [Jailbreak and install KOReader](docs/1-jailbreak-and-koreader.md)
 2. [Set up the dashboard](docs/2-dashboard.md)

@@ -6,7 +6,7 @@
   python3 scripts/setup_kindle.py send --ip 192.168.1.50 ../sleep-screens/space/*.png --to /mnt/us/screensavers
 
 Before `install`: on the Kindle, KOReader > ☰ > Network > SSH server, tick "Login without password", start it.
-After it succeeds you can untick that and tick "Login with key only" + "Start SSH server with KOReader"."""
+After it succeeds, stop the SSH server, tick "Login with key only" + "Start SSH server with KOReader", and start it again."""
 import argparse, base64, concurrent.futures, hashlib, io, json, os, secrets, shlex, shutil, socket, stat, subprocess, sys, tarfile, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

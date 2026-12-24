@@ -18,10 +18,14 @@ Do this once with a book open. In the file browser the same menu is called **Ges
 1. Tap the top of the screen > gear > **Taps and gestures** > **Gestures in reader** > **Long-press on corner** > **Bottom left**.
 2. Under **General**, tick **TRMNL: Start dashboard**.
 
+![Hold the bottom-left corner for the dashboard and the bottom-right corner for Ask AI](img/corners.png)
+
 ## To-do
 
 - **+ New task** adds one. Tap the square to finish it, the star to move it to the top, or the name to give it a day.
 - **Later** holds tasks for future days. They move to **Open** on their day.
+
+![The To-do screen](img/todo.png)
 
 ## Habits
 
@@ -32,6 +36,8 @@ Do this once with a book open. In the file browser the same menu is called **Ges
 ## Lyrics
 
 Tap **Lyrics** and search for a song. Choose a **Timed** result and press **Start** when the music starts. The Kindle follows its own timer, so it works with any player. Searches go from the Kindle to [LRCLIB](https://lrclib.net).
+
+![Timed lyrics, with the current line in black](img/lyrics-timed.png)
 
 ## Battery and night
 
