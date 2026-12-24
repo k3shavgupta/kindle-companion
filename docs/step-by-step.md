@@ -1,6 +1,6 @@
 # Step by step, with pictures
 
-From a normal Kindle to a working dashboard. Do the steps in order. Each one links to a guide with more detail.
+From a normal Kindle to a working dashboard. Do the steps in order.
 
 ![A Kindle on its side showing the habits screen, and a Kindle upright showing a sleep screen](img/hero.png)
 
