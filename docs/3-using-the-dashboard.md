@@ -44,3 +44,4 @@ Tap **Lyrics** and search for a song. Choose a **Timed** result and press **Star
 - The dashboard refreshes every 30 minutes and keeps the Kindle awake.
 - From 11 PM to 7 AM the Kindle can sleep. It wakes at 7 AM with a fresh screen.
 - For longer battery life, choose **3× a day** or **Static** in the controls, or keep it plugged in.
+- To let it sleep after 10 idle minutes in the day too, add the [idle sleep patch](7-extras.md#sleep-when-idle).

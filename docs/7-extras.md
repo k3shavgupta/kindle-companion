@@ -26,6 +26,21 @@ cd ../sleep-screens && python3 -m venv .venv && .venv/bin/pip install pillow num
 
 The result is in `sleep-screens/custom/`. For a Kindle with a sharper screen, change `W` and `H` at the top of the script.
 
+## Sleep when idle
+
+The dashboard normally keeps the Kindle awake. This patch lets it sleep after 10 minutes without a touch, in books and on the dashboard. It saves battery.
+
+```bash
+python3 scripts/setup_kindle.py send --ip <kindle-ip> --to /mnt/us/koreader/patches kindle/patches/2-kindle-idle-sleep.lua
+```
+
+- Press the power button to wake it. The dashboard does not refresh while the Kindle sleeps.
+- To change the time: gear > **Device** > **Autosuspend timeout**.
+- A Kindle in USB drive mode does not sleep. Eject it from the computer first.
+- To undo it, delete the file from `koreader/patches`, restart KOReader and set the timeout you want.
+
+Tested on a Kindle 8th gen.
+
 ## Web browser
 
 ```bash

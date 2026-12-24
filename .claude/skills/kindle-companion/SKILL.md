@@ -104,7 +104,7 @@ Offer these once the dashboard works. Read the guide first, then do the computer
 - Books: `../docs/4-books.md`
 - AI Reader (explain, book memory, daily paper, flashcards): `../docs/5-ai-reader.md`. Say plainly which AI choices send book text off their computer, and let them choose.
 - Away from home with Tailscale: `../docs/6-away-from-home.md`. They sign in to Tailscale themselves.
-- Sleep screens, web browser, dictionary: `../docs/7-extras.md`
+- Sleep screens, sleep when idle, web browser, dictionary: `../docs/7-extras.md`
 - Problems: `../docs/8-troubleshooting.md`
 
 ## Adding a new screen
@@ -127,7 +127,7 @@ On an Android phone: install Termux from F-Droid, then `pkg install git python p
 - **KOReader?** An open-source reading app for e-readers. The TRMNL plugin runs inside it; KOReader also provides the SSH server.
 - **Is jailbreaking safe?** Following kindlemodding.org's current guides is low risk and widely done, but it is still modifying the device at their own risk and may affect warranty. Never factory-reset to "start over": the Kindle may update itself to a firmware with no jailbreak.
 - **Half the screen didn't redraw:** KOReader > Tools > TRMNL Display > E-ink refresh type > Full.
-- **It went to sleep / shows the screensaver:** the plugin keeps it awake while the dashboard runs. If it still sleeps, also turn on KOReader > Tools > More tools > Keep alive, and Settings > Device > Auto suspend: off. Make sure the plugin from this repo is installed (`setup_kindle.py install` again).
+- **It went to sleep / shows the screensaver:** the plugin keeps it awake while the dashboard runs. If it still sleeps, also turn on KOReader > Tools > More tools > Keep alive, and gear > Device > Autosuspend timeout > Disable. If `koreader/patches/2-kindle-idle-sleep.lua` is installed, it is meant to sleep: delete that file to keep it awake. Make sure the plugin from this repo is installed (`setup_kindle.py install` again).
 - **Wi-Fi keeps failing to reconnect:** set "Wi-Fi between refreshes" to Keep on in Controls. The plugin waits for the Kindle's own Wi-Fi to rejoin before fetching.
 - **Battery:** a few days with Wi-Fi on and 30-minute refreshes; longer with "3× a day", Static mode and brightness off. Plugged in at a desk is simplest.
 - **Upside down when sideways:** studio > Settings > Screen direction.

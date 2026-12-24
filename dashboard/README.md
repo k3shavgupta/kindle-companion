@@ -11,6 +11,7 @@ Setup: [guide 2](../docs/2-dashboard.md). Daily use: [guide 3](../docs/3-using-t
 | `server/library.py` | Book list and downloads for the Books screen |
 | `server/reader_bridge.py` | Passes AI requests from the Kindle to Aviato Reader |
 | `kindle/trmnl.koplugin/` | The KOReader plugin |
+| `kindle/patches/` | Optional: [sleep when idle](../docs/7-extras.md#sleep-when-idle) |
 | `scripts/` | Jailbreak picker, server starter, Kindle installer, add books, connect the AI Reader |
 | `catalog/` | Lists of TRMNL plugins and LaraPaper recipes, for ideas |
 | `tests/` | Python tests, and Lua tests for the plugin |

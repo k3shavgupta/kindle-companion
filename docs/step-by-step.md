@@ -180,7 +180,7 @@ Restart KOReader. The Kindle now shows one of these when it sleeps:
 
 - [Use it every day](3-using-the-dashboard.md)
 - [Use it away from home](6-away-from-home.md)
-- [Web browser and dictionary](7-extras.md)
+- [Sleep when idle, web browser and dictionary](7-extras.md)
 - [Fix problems](8-troubleshooting.md)
 
 Made it work on another Kindle? [Tell us which one](https://github.com/k3shavgupta/kindle-companion/issues), with a photo if you can.

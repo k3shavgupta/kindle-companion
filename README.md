@@ -19,7 +19,7 @@ Turn an old jailbroken Kindle into a tappable dashboard and an AI reading compan
 - **Dashboard:** tasks, habits, weather, calendar, quotes, lyrics, news. Tap to tick things off on the Kindle.
 - **Books:** your own library on your computer. Tap a title and it downloads to the Kindle.
 - **AI Reader:** explain a page or a word, ask about a book without spoilers, flashcards, and a morning newspaper made from RSS feeds.
-- **Extras:** sleep screens, a web browser for KOReader, and access away from home.
+- **Extras:** sleep screens, sleep when idle, a web browser for KOReader, and access away from home.
 
 Each part is optional. Start with the dashboard.
 
@@ -49,7 +49,7 @@ Then follow the [step-by-step guide](docs/step-by-step.md). For more detail on o
 4. [Add your books](docs/4-books.md)
 5. [Add the AI Reader](docs/5-ai-reader.md)
 6. [Use it away from home](docs/6-away-from-home.md)
-7. [Sleep screens, web browser, dictionary](docs/7-extras.md)
+7. [Sleep screens, sleep when idle, web browser, dictionary](docs/7-extras.md)
 8. [Fix problems](docs/8-troubleshooting.md)
 
 **Prefer to be guided?** Open this folder in [Claude Code](https://claude.com/claude-code) and say "Set up my Kindle". It follows the [skill](.claude/skills/kindle-companion/SKILL.md) in this repo and does the computer side for you.
