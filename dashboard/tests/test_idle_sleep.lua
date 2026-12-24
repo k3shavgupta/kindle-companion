@@ -86,7 +86,31 @@ loaded.pluginshare.pause_auto_suspend=nil
 device.screen_saver_mode=true
 fire(3900)
 assert(count==4)
+device.screen_saver_mode=nil
+-- A freeze seen on a real Kindle: full battery on USB, it refuses to sleep, and the
+-- t1 timer comes due while idle past the timeout. It must never book itself in the past.
+for _, state in ipairs{ {true,true}, {false,false}, {true,false} } do
+    charging,full=state[1],state[2]
+    clock=clock+100
+    a:onInputEvent()
+    tasks[a.kindle_task]=nil
+    a.last_t1_reset_time=clock
+    a:_schedule_kindle()
+    local began,runs=clock,0
+    while tasks[a.kindle_task] and clock<began+3600 do
+        clock,tasks[a.kindle_task]=tasks[a.kindle_task],nil
+        a.kindle_task()
+        assert(not tasks[a.kindle_task] or tasks[a.kindle_task]>clock,"t1 timer booked in the past: KOReader freezes")
+        runs=runs+1
+        assert(runs<100)
+    end
+    -- After a touch it goes back to resetting t1 as before.
+    a:onInputEvent()
+    a.last_t1_reset_time=clock-1000
+    a.kindle_task()
+    assert(charging and not full or a.last_t1_reset_time==clock)
+end
 saved.auto_suspend_timeout_seconds=720
 dofile(arg[1])
 assert(saved.auto_suspend_timeout_seconds==720 and flushes==1)
-print("PASS: charging, USB unplug after blocked sleep, battery, full, input resets, suspend, resume, locks, settings")
+print("PASS: charging, USB unplug after blocked sleep, battery, full, input resets, suspend, resume, locks, settings, no t1 freeze")

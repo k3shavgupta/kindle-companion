@@ -50,6 +50,22 @@ patch.registerPatchPluginFunc("autosuspend", function(plugin)
         end
     end
 
+    -- KOReader bug: once idle longer than the timeout, its t1 timer books itself in the
+    -- past, again and again, and KOReader never reads another tap. That happens when the
+    -- Kindle refuses to sleep, for example on USB with a full battery. There is nothing
+    -- to reset by then, so only look again in a minute.
+    local reset_t1 = plugin._schedule_kindle
+    if reset_t1 then
+        function plugin:_schedule_kindle()
+            local idle = time.to_number(UIManager:getElapsedTimeSinceBoot() - self.last_action_time)
+            if self.kindle_task and self:_enabled() and idle >= self.auto_suspend_timeout_seconds then
+                UIManager:scheduleIn(60, self.kindle_task)
+                return
+            end
+            return reset_t1(self)
+        end
+    end
+
     function plugin:onSuspend()
         logger.info("Idle sleep: received Suspend")
         return suspend(self)

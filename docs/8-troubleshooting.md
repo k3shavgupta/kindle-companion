@@ -10,6 +10,7 @@
 | Cannot find the Kindle's IP | `python3 scripts/setup_kindle.py find`, or KOReader > Network > Network info |
 | The computer's address changed | Run `setup_kindle.py install --ip <kindle-ip>` again. Reserve the address in your router |
 | The Kindle never sleeps | The dashboard keeps it awake. Add the [idle sleep patch](7-extras.md#sleep-when-idle) |
+| The screen stops answering taps after 10 idle minutes | The first version of the idle sleep patch could freeze KOReader. [Send the current one](7-extras.md#sleep-when-idle) and restart KOReader |
 | Half the screen is old | Tools > TRMNL Display > E-ink refresh type > **Full** |
 | Picture is upside down | Studio > Settings > Screen direction |
 | "Aviato Reader is unavailable" | Start the reader, then run `connect_reader.py` again with a new PIN |
