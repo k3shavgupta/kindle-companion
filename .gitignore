@@ -29,5 +29,5 @@ sleep-screens/out/
 sleep-screens/custom/
 
 # Claude Code: share the setup skill, keep everything else private
-.claude/*
+**/.claude/*
 !/.claude/skills/
