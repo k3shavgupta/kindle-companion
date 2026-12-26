@@ -5,6 +5,7 @@
 | Dashboard does not show | Tools > TRMNL Display > **Start dashboard** |
 | Holding a corner does nothing | [Set up the corner](3-using-the-dashboard.md#open-it-from-a-corner) once |
 | "Failed to reach the server" | Check Wi-Fi, then restart KOReader. Check that the computer is awake |
+| Away-from-home link stays down after restarting KOReader | An early `travel.sh` could miss a quick restart. [Send the current one](6-away-from-home.md) (step 3) and restart KOReader |
 | `kindle_can_reach_server` is false | Allow port 8787 in the computer's firewall. Do not use a guest network |
 | `first login` failed | Tick **Login without password**, start the SSH server and check the IP |
 | Cannot find the Kindle's IP | `python3 scripts/setup_kindle.py find`, or KOReader > Network > Network info |
